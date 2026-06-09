@@ -1,0 +1,29 @@
+# Build directory
+build/
+cmake-build-*/
+
+# Config with API keys — NEVER commit
+config/config.json
+
+# Raw data files from API (large, potentially proprietary)
+data/raw/
+
+# Reports are generated output — optional to track
+# data/reports/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Compiled objects
+*.o
+*.obj
+*.exe
+*.out
+
+# OS files
+.DS_Store
+Thumbs.db
