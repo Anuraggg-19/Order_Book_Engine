@@ -1,0 +1,23 @@
+ORDER BOOK ENGINE -- BENCHMARK REPORT
+Symbol: AAPL | Date: 2024-01-15
+============================================================
+
+LATENCY:
+  P50   : 312 ns
+  P95   : 940 ns
+  P99   : 1,938 ns
+  P999  : 3,459 ns
+  P9999 : 6,823 ns
+  MAX   : 29,020,602 ns
+
+THROUGHPUT:
+  Orders processed : 1,000,000
+  Elapsed time     : 0.575 sec
+  Throughput       : 1,738,000 orders/sec
+  Trades           : 760,929
+
+ACCURACY:
+  Price violations      : 0
+  Time violations       : 0
+  Quantity mismatches   : 0
+  Crossed book events   : 0

@@ -1,0 +1,23 @@
+ORDER BOOK ENGINE -- BENCHMARK REPORT
+Symbol: TEST | Date: 2024-01-15
+============================================================
+
+LATENCY:
+  P50   : 956 ns
+  P95   : 15,355 ns
+  P99   : 139,290 ns
+  P999  : 167,175 ns
+  P9999 : 169,964 ns
+  MAX   : 170,274 ns
+
+THROUGHPUT:
+  Orders processed : 20
+  Elapsed time     : 0.000 sec
+  Throughput       : 44,219 orders/sec
+  Trades           : 10
+
+ACCURACY:
+  Price violations      : 0
+  Time violations       : 0
+  Quantity mismatches   : 0
+  Crossed book events   : 0
